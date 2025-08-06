@@ -19,7 +19,7 @@ The dataset contains MRI images divided into two classes:
 - **Tumor**
 - **No Tumor**
 
-*(You can mention your dataset source here if it's from Kaggle or Figshare)*
+
 
 ## ⚙️ How to Run
 
